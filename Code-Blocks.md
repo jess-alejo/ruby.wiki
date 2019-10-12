@@ -1,9 +1,9 @@
 ## Code Blocks
 * [find](#find)
-* [merge](code_blocks/merge)
-* [collect](code_blocks/collect)
-* [sort](code_blocks/sort)
-* [inject](code_blocks/inject)
+* [merge](#merge)
+* [collect](#collect)
+* [sort](#sort)
+* [inject](#inject)
 
 ### find
 `#find` and `#detect` are synonymous. They return the first object found or nil.
@@ -38,8 +38,52 @@
 hash = { a: 111, b: 222, c: 333 }
 hash.map { |key, val| key }
 # => [:a, :b, :c] # same as hash.keys
-
 ```
+
+`#any?` returns a Boolean indicating if a collection has an item or the block condition was met
+```ruby
+rainbow = %w[red orange yellow green blue indigo violet]
+rainbow.any?
+# => true
+# check if there is a color that has an 'e'
+rainbow.any? { |color| color.include? 'e' }
+# => true
+```
+
+`#all?` returns a Boolean indicating if all the items in a collection met the condition
+```ruby
+rainbow = %w[red orange yellow green blue purple violet]
+# check if all color has an 'e'
+rainbow.all? { |color| color.include? 'e' }
+# => true
+```
+
+`#delete_if?` removes the item in collection that matches the condition
+```ruby
+rainbow = %w[red orange yellow green blue indigo violet]
+# removes all color that has an 'e'
+rainbow.delete_if? { |color| color.exclude? 'e' }
+# => [indigo]
+```
+
+### sort
+`#sort` can be used when sorting arrays, ranges and hashes. The spaceship `<=>` operator is used to determine which item should be placed on the left or right of the collection. It always return an array.
+
+```ruby
+colors = #w[red green violet yellow]
+# sort color by their length of characters
+colors.sort { |color1, color2| color1.length <=> color2.length }
+# => ["red", "green", "violet", "yellow"]
+
+hash = { b: 222, d: 444, i: 999, g: 777 }
+# sort by key
+hash.sort { |item1, item2| item1[0] <=> item2[0] }
+# sort by value
+hash.sort { |item1, item2| item1[1] <=> item2[1] }
+```
+
+
+
 ### merge
 `#merge` is used in hashes
 ```ruby
