@@ -19,7 +19,7 @@ Welcome to the ruby wiki!
 # => 2
 ```
 
-`#find_all` and `#select` are synonymous. It returns an array.
+`#find_all` and `#select` are synonymous. It returns an array of object that matches the condition.
 ```ruby
 # find all even numbers
 (1..10).find_all { |i| i % 2 == 0 }
