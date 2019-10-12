@@ -6,7 +6,7 @@
 * [inject](code_blocks/inject)
 
 ### find
-`#find` and `#detect` are synonymous.  It returns the first object found or nil.
+`#find` and `#detect` are synonymous. They return the first object found or nil.
 
 ```ruby
 # find the first even number
@@ -16,7 +16,7 @@
 # => 2
 ```
 
-`#find_all` and `#select` are synonymous. It returns an array of object that matches the condition.
+`#find_all` and `#select` are synonymous. They return an array of object that matches the condition.
 ```ruby
 # find all even numbers
 (1..10).find_all { |i| i % 2 == 0 }
@@ -26,6 +26,15 @@
 # => [2, 4, 6, 8, 10]
 ```
 
+`#collect` and `#map` are synonymous. They return an array of the result of any processing done upon iterating on an arrays, hashes, or ranges.
+
+```ruby
+['apple', 'banana', 'cherry'].map { |fruit| fruit.reverse }
+# => ["elppa", "ananab", "yrrehc"]
+
+(1..5).collect { |i| i * 1 }
+# => [1, 4, 9, 16, 25]
+```
 ### merge
 `#merge` is used in hashes
 ```ruby
