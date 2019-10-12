@@ -34,6 +34,11 @@
 
 (1..5).collect { |i| i * 1 }
 # => [1, 4, 9, 16, 25]
+
+hash = { a: 111, b: 222, c: 333 }
+hash.map { |key, val| key }
+# => [:a, :b, :c] # same as hash.keys
+
 ```
 ### merge
 `#merge` is used in hashes
