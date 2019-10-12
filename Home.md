@@ -9,7 +9,7 @@ Welcome to the ruby wiki!
 
 ## Code Blocks
 ### find
-The methods `#find` and `#detect` are synonymous
+`#find` and `#detect` are synonymous
 
 ```ruby
 # find the first even number
@@ -18,7 +18,7 @@ The methods `#find` and `#detect` are synonymous
 (1..10).detect { |i| i % 2 == 0 }
 ```
 
-The methods `#find_all` and `#select` are synonymous
+`#find_all` and `#select` are synonymous
 ```ruby
 # find all even numbers
 (1..10).find_all { |i| i % 2 == 0 }
