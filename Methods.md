@@ -1,5 +1,5 @@
 * [Arguments](#Arguments)
-* [Operators are also methods](#Operators)
+* [Operators are also methods](#operators-are-also-methods)
 
 ### Arguments
 * Methods with arguments typically use parentheses.
