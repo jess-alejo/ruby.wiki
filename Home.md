@@ -1,3 +1,4 @@
 Welcome to the ruby wiki!
-* [Methods](Methods)
+* [Control Structures](Control-Structures)
 * [Code Blocks](Code-Blocks)
+* [Methods](Methods)
