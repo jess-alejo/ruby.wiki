@@ -14,3 +14,8 @@
 5.downto(1) { puts 'Hello' }
 (1..5).each { puts 'Hello' }
 ```
+* integer/floats: times, upto, downto, step
+* range: each, step
+* string: each_line, each_byte
+* array: each, each_index, each_with_index
+* hash: each, each_key, each_value, each_pair
