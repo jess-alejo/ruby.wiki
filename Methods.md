@@ -1,4 +1,4 @@
-* Arguments
+* [Arguments](Arguments)
 
 ### Arguments
 * Methods with arguments typically use parentheses.
