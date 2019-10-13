@@ -25,9 +25,34 @@ welcome 'Mary'
 
 ### Operators are also methods
 ```ruby
-8 + 2
-# => 10
- 
+# Mathematical operators
+# 8 + 2
 8.+(2)
 # => 10
+
+# 5 * 5
+5.*(5)
+# => 25
 ```
+
+```ruby
+# array
+fruits = %w[apple banana]
+# => ["apple", "banana"]
+
+# fruits << 'cherry'
+fruits.<<('cherry')
+# => ["apple", "banana", "cherry"]
+
+# fruits[2]
+fruits.[](2)
+# => "cherry"
+
+# fruits[3]= 'dates'
+fruits.[]=(3, 'dates')
+=> "dates"
+
+fruits
+# => ["apple", "banana", "cherry", "dates"]
+```
+Syntactic sugar is syntax within a programming language that is designed to make things easier to read or to express.
