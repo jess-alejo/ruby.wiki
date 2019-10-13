@@ -1,4 +1,5 @@
 * [Arguments](#Arguments)
+* [Operators are also methods](#Operators)
 
 ### Arguments
 * Methods with arguments typically use parentheses.
@@ -22,4 +23,11 @@ welcome 'Mary'
 # => nil
 ```
 
-
+### Operators are also methods
+```ruby
+8 + 2
+# => 10
+ 
+8.+(2)
+# => 10
+```
