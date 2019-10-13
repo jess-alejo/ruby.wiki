@@ -100,3 +100,22 @@ h2 = { b: nil, c: 444 }
 h1.merge(h2) { |key, old_val, new_val| new_val.nil? ? old_val : new_val }
 # => { a: 111, b: 222, c: 444 }
 ```
+
+### inject
+`#inject` is often used when accumulating the result of each iteration.
+
+```ruby
+array = [*1..10]
+# get the total of all numbers in array
+array.inject { |memo, number| memo + number }
+# => 55
+
+# initialize memo to 10 and add the total of all odd numbers in array
+array.inject(10) { |memo, number| number % 2 == 0 ? memo + number : memo }
+# => 40
+
+# use inject to find the longest word in an array
+fruits = ["apple", "banana", "strawberry", "grapes", "pear"]
+fruits.inject { |memo, fruit| memo.length > fruit.length ? memo : fruit }
+# => strawberry
+```
