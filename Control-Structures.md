@@ -1,6 +1,12 @@
 * conditionals
-* loops
+* [loops](#loops)
 * [iterators](#iterators)
+
+### loops
+* break = terminate the whole loop
+* next = jump to the next loop
+* redo = redo this loop
+* retry = start the whole loop over
 
 ### iterators
 ```ruby
