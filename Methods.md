@@ -56,3 +56,31 @@ fruits
 # => ["apple", "banana", "cherry", "dates"]
 ```
 Syntactic sugar is syntax within a programming language that is designed to make things easier to read or to express.
+
+### Conventions
+`.` indicates a class method (`.colors`) while `#` indicates an instance method (`#full_name`)
+
+```ruby
+class Car
+  attr_accessor :make, :year, :color
+  attr_reader :wheels
+  attr_writer :doors
+
+  def initialize(options = {})
+    self.make = options[:make] || 'Volvo'
+    self.year = (options[:year] || 2007).to_i
+    self.color = options[:color] || 'unknown'
+    @wheels = 4
+  end
+
+  def self.colors
+    %w[blue black red green]
+  end
+
+  def full_name
+    "#{year} #{make} (#{color})"
+  end
+end
+```
+
+
